@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Globe Affiliates</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="wrapper-register">
+        <div class="header">
+            <img src="assets/img/logo.png" alt="Globe Logo">
+            <h2>Register</h2>
+        </div>
+        <form class="register-container">
+            <div class="section">
+                <div class="section-title">Account Information</div>
+                <label for="casino">Casino<span class="required">*</span> :</label>
+                <select id="casino" name="casino" required>
+                    <option value="0">--Select--</option>
+                    <option value="ds">Detective Slots</option>
+                    <option value="st">SlotoTribe</option>
+                </select>
+                <label for="username">Username<span class="required">*</span> :</label>
+                <input type="text" id="username" name="username" required>
+                <label for="password">Password<span class="required">*</span> :</label>
+                <input type="password" id="password" name="password" required>
+
+                <label for="password_retype">Password retype<span class="required">*</span> :</label>
+                <input type="password" id="password_retype" name="password_retype" required>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Contact Information</div>
+                <label for="first_name">First Name<span class="required">*</span> :</label>
+                <input type="text" id="first_name" name="first_name" required>
+
+                <label for="last_name">Last Name<span class="required">*</span> :</label>
+                <input type="text" id="last_name" name="last_name" required>
+
+                <label for="email">Email<span class="required">*</span> :</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone number :</label>
+                <input type="tel" id="phone" name="phone">
+
+                <label for="company">Company name :</label>
+                <input type="text" id="company" name="company">
+
+                <label for="website">Website URL<span class="required">*</span> :</label>
+                <input type="url" id="website" name="website" required>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Address Information</div>
+                <label for="address">Address :</label>
+                <input type="text" id="address" name="address">
+
+                <label for="city">City :</label>
+                <input type="text" id="city" name="city">
+
+                <label for="postal_code">Postal Code:</label>
+                <input type="text" id="postal_code" name="postal_code">
+
+                <label for="country">Country<span class="required">*</span> :</label>
+                <select name="country" id="country">
+                    <option value="0">--Select--</option>
+                </select>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Default Configuration</div>
+                <label for="prgram">Program<span class="required">*</span> :</label>
+                <select id="casino" name="casino" required>
+                    <option value="0">--Select--</option>
+                    <option value="2078">40% Revenue Share NNCO</option>
+                </select>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Payment Information</div>
+                <label for="payment_method">Payment method<span class="required">*</span> :</label>
+                <select id="casino" name="casino" required>
+                    <option value="1077">Bitcoin</option>
+                    <option value="1074">Bitcoin.</option>
+                    <option value="1089">USDT</option>
+                </select>
+
+                <label for="payment_address">Payment address<span class="required">*</span> :</label>
+                <input type="text" id="payment_address" name="payment_address" required>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Other Information</div>
+                <label for="teams">Microsoft Teams :</label>
+                <input type="text" id="teams" name="teams">
+
+                <label for="telegram">Telegram Username<span class="required">*</span> :</label>
+                <input type="text" id="telegram" name="telegram" required>
+            </div>
+
+            <small>Required fields are marked with an <span class="required">*</span></small>
+            <button type="submit">Create Account</button>
+            <p>Already have an account?</p>
+            <a href="index.html"><div class="login-button-link">Log In</div></a>
+        </form>
+    </div>
+    
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
